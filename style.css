@@ -1,0 +1,19 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+  background-image: url(https://cdn.wallpapersafari.com/33/25/7dkiQH.png);
+  background-size: cover;
+}
+
+.game-box {
+  max-width: 500px;
+  margin: 40px auto;
+background-color: rgb(79, 166, 192);
+}
+
+#scrambledWord {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #dcd9dd;
+}
